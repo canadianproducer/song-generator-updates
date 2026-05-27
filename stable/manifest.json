@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "channel": "stable",
+  "latestVersion": "0.2.2",
+  "minimumSupportedVersion": "0.2.0",
+  "publishedAt": "2026-05-27T00:00:00.000Z",
+  "download": {
+    "portableUrl": "",
+    "installerUrl": "",
+    "releasePageUrl": "https://github.com/canadianproducer/song-generator-updates/releases"
+  },
+  "releaseNotes": {
+    "summary": "Current stable build with API recovery flow and local JSON presets.",
+    "url": "stable/release-notes/0.2.2.md"
+  },
+  "contact": {
+    "developerName": "",
+    "telegramUrl": "",
+    "supportUrl": ""
+  },
+  "help": {
+    "quickStartUrl": "https://github.com/canadianproducer/song-generator-updates",
+    "faqUrl": ""
+  },
+  "announcement": {
+    "enabled": false,
+    "title": "",
+    "body": "",
+    "url": ""
+  }
+}
