@@ -16,6 +16,8 @@ Do not store API keys, private configs, user databases, build certificates, or u
 
 - `stable/manifest.json` - the stable-channel manifest the app can fetch at startup.
 - `stable/release-notes/` - human-readable release notes by version.
+- `stable/help.md` - short public help page opened from the app.
+- `stable/download.md` - temporary stable update/download page until GitHub Releases are populated.
 
 ## How the app will use it
 

@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "latestVersion": "0.2.3",
+  "latestVersion": "0.2.4",
   "minimumSupportedVersion": "0.2.0",
-  "publishedAt": "2026-05-27T20:00:00.000Z",
+  "publishedAt": "2026-05-27T21:00:00.000Z",
   "download": {
     "portableUrl": "",
     "installerUrl": "",
-    "releasePageUrl": "https://github.com/canadianproducer/song-generator-updates/releases"
+    "releasePageUrl": "https://github.com/canadianproducer/song-generator-updates/blob/main/stable/download.md"
   },
   "releaseNotes": {
-    "summary": "Adds Help/About, app version display, and a remote update-check foundation.",
-    "url": "stable/release-notes/0.2.3.md"
+    "summary": "Fixes update/help links, default language, developer contact, and the active-base header.",
+    "url": "https://github.com/canadianproducer/song-generator-updates/blob/main/stable/release-notes/0.2.4.md"
   },
   "contact": {
-    "developerName": "",
-    "telegramUrl": "",
+    "developerName": "@CanadianProducer",
+    "telegramUrl": "https://t.me/CanadianProducer",
     "supportUrl": ""
   },
   "help": {
-    "quickStartUrl": "https://github.com/canadianproducer/song-generator-updates",
+    "quickStartUrl": "https://github.com/canadianproducer/song-generator-updates/blob/main/stable/help.md",
     "faqUrl": ""
   },
   "announcement": {
