@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "latestVersion": "0.2.2",
+  "latestVersion": "0.2.3",
   "minimumSupportedVersion": "0.2.0",
-  "publishedAt": "2026-05-27T00:00:00.000Z",
+  "publishedAt": "2026-05-27T20:00:00.000Z",
   "download": {
     "portableUrl": "",
     "installerUrl": "",
     "releasePageUrl": "https://github.com/canadianproducer/song-generator-updates/releases"
   },
   "releaseNotes": {
-    "summary": "Current stable build with API recovery flow and local JSON presets.",
-    "url": "stable/release-notes/0.2.2.md"
+    "summary": "Adds Help/About, app version display, and a remote update-check foundation.",
+    "url": "stable/release-notes/0.2.3.md"
   },
   "contact": {
     "developerName": "",
