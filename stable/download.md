@@ -1,18 +1,18 @@
 # Song Generator Stable Download
 
-Latest stable version: **0.2.4**
+Latest stable version: **0.2.5**
 
 This page is the temporary update page for early portable builds. GitHub Releases are not published yet, so the app opens this page instead of an empty Releases screen.
 
 ## Current Build
 
-Version 0.2.4 adds:
+Version 0.2.5 adds:
 
-- cleaner Help/About links;
-- developer contact in the manifest;
-- English as the first-run interface language;
-- a shorter active-base header;
-- clearer update/help links.
+- app icon and in-app emblem;
+- safer local API key storage when Windows encryption is available;
+- `Forget API key` action in Settings;
+- beta tester docs;
+- clean beta package support.
 
 ## Download Status
 

@@ -13,7 +13,7 @@ Song Generator builds local music preset databases for LLM-assisted music produc
 
 The app saves presets, workflow results, master formulas, generator settings, and generated track packages in a local JSON database on the user's computer.
 
-API keys are stored locally in the app settings file in the current development build. Do not share a portable copy from your own machine if you have entered a private API key in it.
+API keys are stored locally and are encrypted with Windows-backed storage when available. Use Settings -> Forget API key before sharing app data or a computer with someone else.
 
 ## Current Limitations
 
