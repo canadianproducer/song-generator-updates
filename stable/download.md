@@ -1,18 +1,15 @@
 # Song Generator Stable Download
 
-Latest stable version: **0.2.5**
+Latest stable version: **0.2.6**
 
 This page is the temporary update page for early portable builds. GitHub Releases are not published yet, so the app opens this page instead of an empty Releases screen.
 
 ## Current Build
 
-Version 0.2.5 adds:
+Version 0.2.6 fixes:
 
-- app icon and in-app emblem;
-- safer local API key storage when Windows encryption is available;
-- `Forget API key` action in Settings;
-- beta tester docs;
-- clean beta package support.
+- the new-base screen now says "Add a new music base" when at least one base already exists;
+- the Electron window/taskbar icon now uses the GenreCompass app icon explicitly.
 
 ## Download Status
 

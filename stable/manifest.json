@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "latestVersion": "0.2.5",
+  "latestVersion": "0.2.6",
   "minimumSupportedVersion": "0.2.0",
-  "publishedAt": "2026-05-27T22:00:00.000Z",
+  "publishedAt": "2026-05-28T12:00:00.000Z",
   "download": {
     "portableUrl": "",
     "installerUrl": "",
     "releasePageUrl": "https://github.com/canadianproducer/song-generator-updates/blob/main/stable/download.md"
   },
   "releaseNotes": {
-    "summary": "Adds app icon, safer local key storage, beta tester docs, and a clean beta package.",
-    "url": "https://github.com/canadianproducer/song-generator-updates/blob/main/stable/release-notes/0.2.5.md"
+    "summary": "Fixes add-base copy and applies the new app icon to the Electron window/taskbar.",
+    "url": "https://github.com/canadianproducer/song-generator-updates/blob/main/stable/release-notes/0.2.6.md"
   },
   "contact": {
     "developerName": "@CanadianProducer",
